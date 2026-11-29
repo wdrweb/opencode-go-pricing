@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-11-29T01:31:16.187Z",
+  "fetchedAt": "2026-11-29T09:53:19.645Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -220,9 +220,9 @@
     },
     {
       "name": "Gemini 4 Argon",
-      "inp": 2,
-      "out": 10,
-      "cacheR": 0.1,
+      "inp": 4,
+      "out": 20,
+      "cacheR": 0.2,
       "cacheW": null,
       "usage": 30
     },
