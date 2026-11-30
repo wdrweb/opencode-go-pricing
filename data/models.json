@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-11-30T01:07:13.493Z",
+  "fetchedAt": "2026-11-30T10:17:16.498Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -113,14 +113,6 @@
       "cacheR": 0.042,
       "cacheW": null,
       "usage": 30
-    },
-    {
-      "name": "Kimi K2.7 Code",
-      "inp": 0.95,
-      "out": 4,
-      "cacheR": 0.19,
-      "cacheW": null,
-      "usage": 60
     },
     {
       "name": "Kimi K3",
