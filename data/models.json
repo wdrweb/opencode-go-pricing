@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-11-30T10:17:16.498Z",
+  "fetchedAt": "2026-11-30T23:31:34.059Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -155,14 +155,6 @@
       "usage": 20
     },
     {
-      "name": "Step 5 Preview",
-      "inp": 1,
-      "out": 2.7,
-      "cacheR": 0.1,
-      "cacheW": null,
-      "usage": 15
-    },
-    {
       "name": "Beam Free",
       "inp": 0,
       "out": 0,
@@ -227,14 +219,6 @@
       "usage": 60
     },
     {
-      "name": "Hy4 flash Free",
-      "inp": 0,
-      "out": 0,
-      "cacheR": 0,
-      "cacheW": null,
-      "usage": null
-    },
-    {
       "name": "Qwen4 Max",
       "inp": 1.5,
       "out": 4.5,
@@ -251,12 +235,12 @@
       "usage": 60
     },
     {
-      "name": "HungerG Free",
-      "inp": 0,
-      "out": 0,
-      "cacheR": 0,
+      "name": "Step 5",
+      "inp": 1,
+      "out": 2.7,
+      "cacheR": 0.1,
       "cacheW": null,
-      "usage": null
+      "usage": 15
     },
     {
       "name": "Jev 1.14",
@@ -305,6 +289,14 @@
       "cacheR": null,
       "cacheW": null,
       "usage": 10
+    },
+    {
+      "name": "Hy4 flash",
+      "inp": 0.07,
+      "out": 0.281,
+      "cacheR": 0.003,
+      "cacheW": null,
+      "usage": 100
     }
   ]
 }
