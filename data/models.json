@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-01T14:32:29.494Z",
+  "fetchedAt": "2026-12-02T12:52:56.268Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -155,14 +155,6 @@
       "usage": 20
     },
     {
-      "name": "Beam Free",
-      "inp": 0,
-      "out": 0,
-      "cacheR": 0,
-      "cacheW": null,
-      "usage": null
-    },
-    {
       "name": "Qwen3.8 Max",
       "inp": 2,
       "out": 6,
@@ -208,7 +200,7 @@
       "out": 20,
       "cacheR": 0.2,
       "cacheW": null,
-      "usage": 30
+      "usage": 15
     },
     {
       "name": "Hy4",
@@ -297,6 +289,14 @@
       "cacheR": 0.003,
       "cacheW": null,
       "usage": 100
+    },
+    {
+      "name": "Beam Contributor",
+      "inp": 0,
+      "out": 0,
+      "cacheR": 0,
+      "cacheW": null,
+      "usage": null
     }
   ]
 }
