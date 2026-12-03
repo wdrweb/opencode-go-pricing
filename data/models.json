@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-02T12:52:56.268Z",
+  "fetchedAt": "2026-12-03T15:37:34.115Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -297,6 +297,14 @@
       "cacheR": 0,
       "cacheW": null,
       "usage": null
+    },
+    {
+      "name": "GLM-5.4",
+      "inp": 1.4,
+      "out": 4.4,
+      "cacheR": 0.26,
+      "cacheW": null,
+      "usage": 15
     }
   ]
 }
