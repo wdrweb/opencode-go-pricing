@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-03T15:37:34.115Z",
+  "fetchedAt": "2026-12-04T08:52:02.712Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -303,6 +303,14 @@
       "inp": 1.4,
       "out": 4.4,
       "cacheR": 0.26,
+      "cacheW": null,
+      "usage": 15
+    },
+    {
+      "name": "MiniMax M4",
+      "inp": 0.8,
+      "out": 3.1,
+      "cacheR": 0.05,
       "cacheW": null,
       "usage": 15
     }
