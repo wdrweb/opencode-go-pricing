@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-05T23:51:19.160Z",
+  "fetchedAt": "2026-12-06T06:00:00.750Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -313,6 +313,14 @@
       "cacheR": 0.05,
       "cacheW": null,
       "usage": 15
+    },
+    {
+      "name": "SubQ Savant 1.4 Free",
+      "inp": 0,
+      "out": 0,
+      "cacheR": 0,
+      "cacheW": null,
+      "usage": null
     }
   ]
 }
