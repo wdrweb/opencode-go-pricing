@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-07T04:00:22.638Z",
+  "fetchedAt": "2026-12-07T15:58:06.419Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -97,22 +97,6 @@
       "cacheR": 0.01,
       "cacheW": 0.125,
       "usage": 15
-    },
-    {
-      "name": "Hy3",
-      "inp": 0.14,
-      "out": 0.58,
-      "cacheR": 0.035,
-      "cacheW": null,
-      "usage": 60
-    },
-    {
-      "name": "Hy4 preview",
-      "inp": 0.834,
-      "out": 2.501,
-      "cacheR": 0.042,
-      "cacheW": null,
-      "usage": 30
     },
     {
       "name": "Kimi K3",
@@ -232,7 +216,7 @@
       "out": 2.7,
       "cacheR": 0.1,
       "cacheW": null,
-      "usage": 15
+      "usage": 60
     },
     {
       "name": "Jev 1.14",
