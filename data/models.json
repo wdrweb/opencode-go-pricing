@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-15T11:51:06.693Z",
+  "fetchedAt": "2026-12-16T05:36:27.627Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -313,6 +313,22 @@
       "cacheR": 0,
       "cacheW": null,
       "usage": null
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 Fast (Off-Peak)",
+      "inp": 0.3,
+      "out": 1.2,
+      "cacheR": 0.006,
+      "cacheW": null,
+      "usage": 20
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 Fast (Peak)",
+      "inp": 0.6,
+      "out": 2.4,
+      "cacheR": 0.012,
+      "cacheW": null,
+      "usage": 20
     }
   ]
 }
