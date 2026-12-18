@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-18T12:02:57.114Z",
+  "fetchedAt": "2026-12-18T17:47:54.648Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -317,6 +317,14 @@
     {
       "name": "Gemini Decision 2",
       "inp": 0.1,
+      "out": 0,
+      "cacheR": null,
+      "cacheW": null,
+      "usage": 10
+    },
+    {
+      "name": "Jev 1.16",
+      "inp": 0.021,
       "out": 0,
       "cacheR": null,
       "cacheW": null,
