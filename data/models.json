@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-20T02:08:34.425Z",
+  "fetchedAt": "2026-12-20T08:36:16.362Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -329,6 +329,22 @@
       "cacheR": null,
       "cacheW": null,
       "usage": 10
+    },
+    {
+      "name": "GLM-5.3 Fast",
+      "inp": 2.8,
+      "out": 8.8,
+      "cacheR": 0.52,
+      "cacheW": null,
+      "usage": 20
+    },
+    {
+      "name": "Kimi K3.1 Pro Fast",
+      "inp": 4,
+      "out": 20,
+      "cacheR": 0.4,
+      "cacheW": 4,
+      "usage": 20
     }
   ]
 }
