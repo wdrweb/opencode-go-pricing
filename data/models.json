@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-21T08:27:34.921Z",
+  "fetchedAt": "2026-12-21T18:08:08.686Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -200,7 +200,7 @@
       "out": 2.7,
       "cacheR": 0.1,
       "cacheW": null,
-      "usage": 60
+      "usage": 15
     },
     {
       "name": "Jev 1.14",
