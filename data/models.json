@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-22T15:13:24.337Z",
+  "fetchedAt": "2026-12-22T20:58:10.047Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -345,6 +345,14 @@
       "cacheR": 0.4,
       "cacheW": 4,
       "usage": 20
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "inp": 0.3,
+      "out": 1.2,
+      "cacheR": 0.006,
+      "cacheW": 0.3,
+      "usage": 15
     }
   ]
 }
