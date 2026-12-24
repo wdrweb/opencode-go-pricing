@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-23T21:05:27.047Z",
+  "fetchedAt": "2026-12-24T01:41:10.769Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -283,14 +283,6 @@
       "usage": 15
     },
     {
-      "name": "SubQ Savant 1.4 Free",
-      "inp": 0,
-      "out": 0,
-      "cacheR": 0,
-      "cacheW": null,
-      "usage": null
-    },
-    {
       "name": "Muse Ember 1.1",
       "inp": 0.07,
       "out": 0.35,
@@ -353,6 +345,22 @@
       "cacheR": 0.006,
       "cacheW": 0.3,
       "usage": 15
+    },
+    {
+      "name": "SubQ Savant 1.4",
+      "inp": 0.1,
+      "out": 0.5,
+      "cacheR": 0.01,
+      "cacheW": null,
+      "usage": 30
+    },
+    {
+      "name": "SubQ Savant 1.5",
+      "inp": 0.1,
+      "out": 0.5,
+      "cacheR": 0.01,
+      "cacheW": null,
+      "usage": 30
     }
   ]
 }
