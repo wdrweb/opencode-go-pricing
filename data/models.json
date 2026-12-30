@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "fetchedAt": "2026-12-30T11:35:20.684Z",
+  "fetchedAt": "2026-12-30T19:05:42.750Z",
   "models": [
     {
       "name": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -176,7 +176,7 @@
       "out": 2.501,
       "cacheR": 0.042,
       "cacheW": null,
-      "usage": 60
+      "usage": 15
     },
     {
       "name": "Qwen4 Max",
